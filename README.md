@@ -1,26 +1,27 @@
 <p align="center">
-  <a href="https://scops.dev"><img src="https://scops.dev/assets/img/scops-logo.png" width="96" alt="Scops"></a>
+  <a href="https://dbcove.com"><img src="https://dbcove.com/assets/img/dbcove-logo.png" width="96" alt="dbCove"></a>
 </p>
 
-<h1 align="center">Scops</h1>
+<h1 align="center">dbCove</h1>
 
 <p align="center">
   <b>Intelligence for your databases.</b><br>
-  The next-gen monitoring platform for Oracle, SQL Server and PostgreSQL, with MySQL and MongoDB coming soon.
+  The next-gen monitoring platform for Oracle, SQL Server, PostgreSQL, MySQL and MongoDB.<br>
+  <sub>Formerly Scops.</sub>
 </p>
 
 <p align="center">
-  <a href="https://scops.dev">Website</a> ·
-  <a href="https://demo.scops.dev">Live demo</a> ·
-  <a href="https://scops.dev/docs">Docs</a> ·
-  <a href="https://scops.dev/#pricing">Download</a>
+  <a href="https://dbcove.com">Website</a> ·
+  <a href="https://demo.dbcove.com">Live demo</a> ·
+  <a href="https://dbcove.com/docs">Docs</a> ·
+  <a href="https://dbcove.com/#pricing">Download</a>
 </p>
 
 <p align="center">
-  <a href="https://demo.scops.dev"><img src="assets/activity.gif" alt="Activity by wait class with Radar Engine findings, live" width="900"></a>
+  <a href="https://demo.dbcove.com"><img src="assets/activity.gif" alt="Activity by wait class with Radar Engine findings, live" width="900"></a>
 </p>
 
-## Why DBAs choose Scops
+## Why DBAs choose dbCove
 
 **Agentless.** One read-only account per database or instance. Nothing is installed on the database servers.
 
@@ -28,27 +29,27 @@
 
 **Radar Engine.** 130+ detectors catch the problems that are hardest to see coming, before they turn into incidents. It is also the most powerful way to find the root cause of the ones that already happened.
 
-**Scops AI.** Equipped with 40+ agentic tools to think and act like a DBA.
+**dbCove AI.** Equipped with 40+ agentic tools to think and act like a DBA.
 
 **Automation, Archiving & Compression for Oracle.** Statistics, datafiles, compression and archiving handled from one place.
 
 ## See it in action
 
 <p align="center">
-  <a href="https://scops.dev/assets/video/scops-launch.mp4"><img src="assets/film.jpg" alt="Watch Scops at work, about a minute" width="900"></a>
+  <a href="https://dbcove.com/assets/video/dbcove-launch.mp4"><img src="assets/film.jpg" alt="Watch dbCove at work, about a minute" width="900"></a>
 </p>
 
 ## Get started
 
-Community is free for 2 databases with the full product. Try the [live demo](https://demo.scops.dev) without installing anything, or [download Scops](https://scops.dev/#pricing).
+Community is free for 2 databases of each engine, with the full product. Try the [live demo](https://demo.dbcove.com) without installing anything, or [download dbCove](https://dbcove.com/#pricing).
 
 ## Read more
 
-- [Best Oracle monitoring tools in 2026: 14 compared](https://scops.dev/best-oracle-monitoring-tools)
-- [Oracle session history without the Diagnostics Pack](https://scops.dev/oracle-session-history-without-diagnostics-pack)
-- [Oracle MCP server vs Scops AI](https://scops.dev/oracle-mcp-server-vs-scops-ai)
-- [All Oracle problems and how Scops catches them](https://scops.dev/oracle-problems)
+- [Best Oracle monitoring tools in 2026: 14 compared](https://dbcove.com/best-oracle-monitoring-tools)
+- [Oracle session history without the Diagnostics Pack](https://dbcove.com/oracle-session-history-without-diagnostics-pack)
+- [Oracle MCP server vs dbCove AI](https://dbcove.com/oracle-mcp-server-vs-dbcove-ai)
+- [All Oracle problems and how dbCove catches them](https://dbcove.com/oracle-problems)
 
 ---
 
-<p align="center"><a href="https://scops.dev">scops.dev</a> · <a href="mailto:hello@scops.dev">hello@scops.dev</a></p>
+<p align="center"><a href="https://dbcove.com">dbcove.com</a> · <a href="mailto:hello@scops.dev">hello@scops.dev</a></p>
